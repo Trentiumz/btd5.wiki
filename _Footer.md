@@ -1,0 +1,2 @@
+## setup
+There isn't much setup so far, but you'll need to install processing. For most IDE's, you can just download processing [here](https://processing.org/download/), then add the library in your IDE. The jar to add would be in the "core" folder
